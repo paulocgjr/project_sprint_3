@@ -6,7 +6,7 @@ Projeto do bootcamp de Cientista de Dados da TripleTen.
 
 Limpar os dados e preparar um relatório sobre os hábitos de compra dos clientes do Instacart, com gráficos ao final de cada análise.
 
-Dados: `instacart_orders.csv`, `products.csv`, `order_products.csv`, `aisles.csv`, `departments.csv`.
+Dados: `instacart_orders.csv`, `products.csv`, `order_products.csv`, `aisles.csv`, `departments.csv`. O arquivo `order_products.csv` (86 MB) está no Google Drive: [baixar order_products.csv](https://drive.google.com/file/d/1WiO4fLmOuhTKnUXlqBnxfJHqY_25iR1x/view?usp=drivesdk).
 
 ## O que foi feito
 
